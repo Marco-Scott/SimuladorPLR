@@ -1,0 +1,56 @@
+# Build results
+using System.Diagnostics;
+
+bin /
+obj /
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code settings
+.vscode /
+
+# Visual Studio settings
+*.vs /
+.vs /
+
+# NuGet packages
+*.nupkg
+packages /
+*.snupkg
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# IDE crash reports
+CrashReports /
+
+# Compiled DLLs and executables
+*.dll
+*.exe
+
+# Debug and release folders
+Debug /
+Release /
+
+# Dotnet-specific
+project.lock.json
+project.fragment.lock.json
+artifacts /
+
+# Rider IDE
+.idea /
+
+# OS-specific
+Thumbs.db
+.DS_Store
